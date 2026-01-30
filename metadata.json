@@ -1,0 +1,8 @@
+{
+  "name": "OmniCommunity Agentic Platform",
+  "description": "A dual-vertical AI platform bridging Cannabis Retail and HOA Management through personalized AI Concierges, real-time agent monitoring, and enterprise-grade compliance automation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
